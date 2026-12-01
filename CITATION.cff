@@ -1,21 +1,19 @@
- cff-version: 1.2.0
+cff-version: 1.2.0
 message: "If you use this research, please cite it as follows."
-title: "Rahu e Ketu - Il Mistero dei Pianeti Ombra"
+title: "Rahu e Ketu – Il Mistero dei Pianeti Ombra"
 type: article
 authors:
-
-- family-names: Lalgi
-  given-names: Dineshkumar
-  affiliation: "Kisro Foundation"
-  abstract: >-
-  A theoretical investigation of Rahu and Ketu, the lunar nodes,
-  and the proposed Dilaso Spiral Wave Force (DSWF) hypothesis.
-  keywords:
-- Rahu
-- Ketu
-- Lunar Nodes
-- Indian Astronomy
-- Cosmology
-- Dilaso Spiral Wave Force
-- DSWF
-  license: CC-BY-4.0
+  - family-names: Lalgi
+    given-names: Dineshkumar
+    affiliation: Kisro Foundation
+abstract: >-
+  A theoretical investigation of Rahu and Ketu,
+  the lunar nodes, and the proposed Dilaso Spiral
+  Wave Force hypothesis.
+keywords:
+  - Rahu
+  - Ketu
+  - Lunar Nodes
+  - Astronomy
+  - Astrophysics
+  - Dilaso Spiral Wave Force
