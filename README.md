@@ -1,5 +1,8 @@
 # Il-Mistero-del-Pianeta-Ombra
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644234.svg)](https://doi.org/10.5281/zenodo.24644234)
+
  Rahu e Ketu – Il Mistero dei Pianeti Ombra
 
 Un'indagine astronomica e cosmologica attraverso l'ipotesi della Dilaso Spiral Wave Force (DSWF)
