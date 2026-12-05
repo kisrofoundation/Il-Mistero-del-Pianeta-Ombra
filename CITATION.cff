@@ -1,13 +1,17 @@
 
 cff-version: 1.2.0
 message: "If you use this research, please cite it as follows."
+
 title: "Rahu e Ketu – Il Mistero dei Pianeti Ombra"
 type: article
+
 authors:
   - family-names: "Lalgi"
     given-names: "Dineshkumar"
     affiliation: "Kisro Foundation"
-doi: "https://doi.org/10.5281/zenodo.24644234"
+
+doi: "10.5281/zenodo.24644234"
+
 abstract: >-
   A theoretical investigation of Rahu and Ketu,
   the lunar nodes, and the proposed Dilaso Spiral
@@ -15,6 +19,7 @@ abstract: >-
   explores a hypothetical framework connecting
   stellar rotation, celestial dynamics, and
   possible cosmic field interactions.
+
 keywords:
   - Rahu
   - Ketu
@@ -24,10 +29,15 @@ keywords:
   - Cosmology
   - Dilaso Spiral Wave Force
   - DSWF
+
+url: "https://github.com/kisrofoundation/Il-Mistero-del-Pianeta-Ombra"
+
 preferred-citation:
   type: article
   authors:
     - family-names: "Lalgi"
       given-names: "Dineshkumar"
   title: "Rahu e Ketu – Il Mistero dei Pianeti Ombra"
-  doi: "https://doi.org/10.5281/zenodo.24644234"
+  doi: "10.5281/zenodo.24644234"
+
+
