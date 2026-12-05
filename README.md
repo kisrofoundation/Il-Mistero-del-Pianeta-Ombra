@@ -32,26 +32,31 @@ Settore di ricerca: Astrofisica, Astronomia e Cosmologia
 
 ## 1. Introduzione
 
-Rahu e Ketu occupano una posizione di grande rilievo nell'antica astronomia indiana, nell'astrologia vedica e nella filosofia cosmologica. Da molti secoli sono associati alle eclissi, ai movimenti planetari, ai cicli temporali e alle possibili interazioni tra i fenomeni celesti e la vita umana.
+Rahu e Ketu occupano un posto significativo nell'astronomia tradizionale indiana e nella storia del pensiero astronomico. Nella terminologia astronomica moderna, essi corrispondono rispettivamente al nodo lunare ascendente e al nodo lunare discendente, due punti geometrici nei quali l'orbita della Luna interseca il piano dell'eclittica.
 
-Nella tradizione indiana, Rahu e Ketu sono ampiamente conosciuti come Chhaya Graha (Pianeti Ombra). A differenza dei pianeti visibili, non sono corpi celesti fisici dotati di una superficie osservabile. Dal punto di vista astronomico, corrispondono rispettivamente al nodo lunare ascendente e al nodo lunare discendente.
+Sebbene non siano corpi celesti fisici, questi due punti svolgono un ruolo fondamentale nella comprensione delle eclissi solari e lunari e dei cicli orbitali della Luna.
 
-Questi due punti geometrici, situati a circa 180 gradi l'uno dall'altro, svolgono un ruolo fondamentale nella comprensione e nel calcolo delle eclissi solari e lunari.
+La presente ricerca propone un'indagine teorica sul significato astronomico dei nodi lunari e sviluppa un quadro concettuale indipendente denominato Dilaso Spiral Wave Force (DSWF).
 
-Questo progetto intende approfondire il significato astronomico e cosmologico di Rahu e Ketu, esplorando una possibile interpretazione teorica attraverso l'ipotesi della Dilaso Spiral Wave Force (DSWF).
+L'ipotesi DSWF prende in considerazione la possibile relazione tra rotazione stellare, orientamento assiale e ipotetiche interazioni caratterizzate da una struttura spiraliforme. In questo contesto, viene esplorata anche una possibile interpretazione teorica delle cosiddette configurazioni dei pianeti ombra.
 
-## 2. Obiettivo della ricerca
+È importante sottolineare che la DSWF non è una forza fisica riconosciuta né scientificamente dimostrata. Si tratta di un'ipotesi teorica esplorativa che richiede una formulazione matematica rigorosa, verifiche osservative e valutazioni scientifiche indipendenti.
 
-L'obiettivo principale di questa ricerca è esplorare una possibile relazione tra:
+## 2. Obiettivi della ricerca
 
-- La rotazione e l'orientamento assiale del Sole.
-- Le dinamiche di rotazione dei corpi celesti.
-- I nodi orbitali della Luna.
-- Le interazioni teoriche tra campi e onde cosmiche.
-- I possibili fenomeni associati alle strutture a spirale nello spazio.
-- La relazione tra dinamiche stellari e processi cosmologici.
+L'obiettivo principale di questa ricerca è esaminare i nodi lunari di Rahu e Ketu attraverso una prospettiva che metta in relazione le conoscenze astronomiche consolidate con una nuova proposta teorica indipendente.
 
-La ricerca propone nuove domande teoriche che potrebbero essere approfondite attraverso osservazioni astronomiche, modelli matematici e verifiche sperimentali.
+Gli obiettivi specifici comprendono:
+
+- Descrivere la natura geometrica dei nodi lunari ascendente e discendente.
+- Esaminare il ruolo di Rahu e Ketu nella dinamica orbitale della Luna e nella formazione delle eclissi.
+- Presentare l'ipotesi Dilaso Spiral Wave Force (DSWF) come possibile modello teorico di interazione spiraliforme.
+- Esplorare, in via ipotetica, il rapporto tra rotazione stellare, orientamento dell'asse di rotazione e possibili configurazioni di campi cosmici.
+- Analizzare la proposta teorica di una regione situata a circa 6,4 unità astronomiche (AU) dal Sole.
+- Individuare possibili metodi matematici e osservativi per valutare la validità o i limiti dell'ipotesi DSWF.
+- Distinguere chiaramente i concetti astronomici verificati dalle interpretazioni teoriche ancora da dimostrare.
+
+Questa ricerca non intende sostituire i modelli astronomici e astrofisici esistenti, ma propone un quadro esplorativo che possa essere sottoposto a esame critico, verifica indipendente e ulteriori sviluppi scientifici.
 
 ## 3. Rahu e Ketu: i nodi lunari
 
